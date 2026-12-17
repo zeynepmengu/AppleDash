@@ -43,3 +43,9 @@ AppleDash tasarımında modern ve sade bir görünüm hedeflenmiştir.
 ![Öne Çıkanlar](OneCikanlar.png)
 ![Sepet](Sepet.png)
 ![Yeni Sezon](YeniSezon.png)
+
+## 🌐 Canlı Demo
+
+AppleDash projesini canlı incelemek için:
+
+https://appledash.nfy.fyi
