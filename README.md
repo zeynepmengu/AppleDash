@@ -32,3 +32,14 @@ AppleDash tasarımında modern ve sade bir görünüm hedeflenmiştir.
 
 ## 📸 Ekran Görüntüleri
 
+![Ana Sayfa](AnaSayfa.png)
+![Arama](Arama.png)
+![Biz](Biz.png)
+![Footer](Footer.png)
+![Hakkımızda](Hakkimizda.png)
+![İletişim](Iletisim.png)
+![Memnuniyet](Memnuniyet.png)
+![Ödeme](Odeme.png)
+![Öne Çıkanlar](OneCikanlar.png)
+![Sepet](Sepet.png)
+![Yeni Sezon](YeniSezon.png)
