@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" 
+    integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" 
+    crossorigin="anonymous" 
+    referrerpolicy="no-referrer"><!--ikonlara erişim-->
+    <title>AppleDash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--HEADER ALANI BAŞLANGICI-->
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="resimler/logo.png" alt="logo">
+        </a>
+        <nav class="navbar">
+            <a href="#" class="active">Ana Sayfa</a>
+            <a href="#">Yeni Sezon</a>
+            <a href="#">Öne Çıkanlar</a>
+            <a href="#">Hakkımızda</a>
+            <a href="#">Memnuniyet</a>
+            <a href="#">İletişim</a>
+            <a href="#">Detaylar</a>
+        </nav>
+        <div class="buttons">
+            <button id="search-btn">
+                <i class="fas fa-search"></i>
+            </button>
+            <button id="cart-btn">
+                <i class="fas fa-shopping-cart"></i>
+            </button>
+            <button id="theme-btn">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <div class="search-form">
+            <input type="text" 
+            class="search-input" 
+            id="search-box" 
+            placeholder="ürün ara..."/>
+            <i class="fas fa-search"></i>
+        </div>
+        <div class="cart-items-container">
+            <div class="cart-item">
+                <i class="fas fa-times"></i> <!--Sepet Kısmındaki Çarpı-->
+                <img src="resimler/urun1.png" alt="kaban"/>
+                <div class="content">
+                    <h3>Kahverengi Kaban</h3>
+                    <div class="price">2.999</div>
+                </div>
+            </div>
+            <div class="cart-item">
+                <i class="fas fa-times"></i> <!--Sepet Kısmındaki Çarpı-->
+                <img src="resimler/urun2.png" alt="kaban"/>
+                <div class="content">
+                    <h3>Bordo Oversize Triko</h3>
+                    <div class="price">1.500</div>
+                </div>
+            </div>
+            <div class="cart-item">
+                <i class="fas fa-times"></i> <!--Sepet Kısmındaki Çarpı-->
+                <img src="resimler/urun3.png" alt="kaban"/>
+                <div class="content">
+                    <h3>Açık Mavi Jean Pantolon</h3>
+                    <div class="price">1.800</div>
+                </div>
+            </div>
+            <div class="cart-item">
+                <i class="fas fa-times"></i> <!--Sepet Kısmındaki Çarpı-->
+                <img src="resimler/urun4.png" alt="kaban"/>
+                <div class="content">
+                    <h3>Uzun Kahverengi Çizme</h3>
+                    <div class="price">3.499</div>
+                </div>
+            </div>
+            
+            <a href="odeme.html" class="btn">Siparişi Tamamla</a>
+        </div>
+    </header>
+    <!--HEADER ALANI SONU-->
+
+    <!--ANA SAYFA BAŞLANGICI-->
+    <section class="main">
+        <div class="content">
+            <h3>GÜVENLİ ALIŞVERİŞİN ADRESİ: APPLEDASH</h3>
+            <p>Modayı Güvenle Keşfet</p>
+            <a href="#" class="btn">Alışverişe Başla -></a>
+        </div>
+    </section>
+    <!--ANA SAYFA SONU-->
+
+    <!--YENİ SEZON BAŞLANGICI-->
+    <section class="menu">
+        <h1 class="heading">YENİ <span>sezon</span></h1>
+        <div class="box-container">
+            <article class="box">
+                <div class="box-head">
+                    <figure>
+                        <img src="resimler/urun1.png" alt="kaban yükleniyor...">
+                        <figcaption>KABAN</figcaption>
+                    </figure>
+                    <h3>Kahverengi Kaban</h3>
+                    <div class="price">2.999<span>3.499</span></div>
+                </div>
+                <div class="box-bottom">
+                    <a href="#" class="btn">Sepete Ekle</a>
+                </div>
+            </article>
+            <article class="box">
+                <div class="box-head">
+                    <figure>
+                        <img src="resimler/urun2.png" alt="triko yükleniyor...">
+                        <figcaption>TRİKO</figcaption>
+                    </figure>
+                    <h3>Bordo Oversize Triko</h3>
+                    <div class="price">1.500<span>2.000</span></div>
+                </div>
+                <div class="box-bottom">
+                    <a href="#" class="btn">Sepete Ekle</a>
+                </div>
+            </article>
+            <article class="box">
+                <div class="box-head">
+                    <figure>
+                        <img src="resimler/urun3.png" alt="jean yükleniyor...">
+                        <figcaption>JEAN</figcaption>
+                    </figure>
+                    <h3>Açık Mavi Jean Pantolon</h3>
+                    <div class="price">1.800<span>2.299</span></div>
+                </div>
+                <div class="box-bottom">
+                    <a href="#" class="btn">Sepete Ekle</a>
+                </div>
+            </article>
+            <article class="box">
+                <div class="box-head">
+                    <figure>
+                        <img src="resimler/urun4.png" alt="çizme yükleniyor...">
+                        <figcaption>ÇİZME</figcaption>
+                    </figure>
+                    <h3>Uzun Kahverengi Çizme</h3>
+                    <div class="price">3.499<span>5.499</span></div>
+                </div>
+                <div class="box-bottom">
+                    <a href="#" class="btn">Sepete Ekle</a>
+                </div>
+            </article>
+        </div>
+    </section>
+    <!--YENİ SEZON SONU-->
+
+    <!--ÖNE ÇIKANLAR BAŞLANGICI-->
+    <section class="urunler">
+        <h1 class="heading">öne çıkan <span>ürünler</span></h1>
+        <div class="box-container">
+            <article class="box">
+                <div class="box-head">
+                    <span class="title">En Çok Favorilenen #1</span>
+                    <a href="#" class="name">Bordo Bluz</a>
+                </div>
+                <div class="image">
+                    <img src="resimler//bluz1.png">
+                </div>
+                <div class="box-bottom">
+                    <div class="info">
+                        <b class="price">900 TL</b>
+                        <span class="kumas">Saten</span>
+                    </div>
+                    <div class="urunler-btn">
+                        <a href="#">
+                            <i class="fas fa-plus"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article class="box">
+                <div class="box-head">
+                    <span class="title">En Çok Satılan #1</span>
+                    <a href="#" class="name">Siyah Bluz</a>
+                </div>
+                <div class="image">
+                    <img src="resimler//bluz2.png">
+                </div>
+                <div class="box-bottom">
+                    <div class="info">
+                        <b class="price">700 TL</b>
+                        <span class="kumas">Pamuk</span>
+                    </div>
+                    <div class="urunler-btn">
+                        <a href="#">
+                            <i class="fas fa-plus"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article class="box">
+                <div class="box-head">
+                    <span class="title">En Çok Ziyaret Edilen #1</span>
+                    <a href="#" class="name">Beyaz Bluz</a>
+                </div>
+                <div class="image">
+                    <img src="resimler//bluz3.png">
+                </div>
+                <div class="box-bottom">
+                    <div class="info">
+                        <b class="price">550 TL</b>
+                        <span class="kumas">Saten</span>
+                    </div>
+                    <div class="urunler-btn">
+                        <a href="#">
+                            <i class="fas fa-plus"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+    <!--ÖNE ÇIKANLAR SONU-->
+
+    <!--HAKKIMIZDA BAŞLANGICI-->
+    <section class="hakkimizda">
+        <h1 class="heading">BİZİM <span>hakkımızda</span></h1>
+        <div class="row">
+            <div class="image">
+                <img src="resimler/hakkimizda.jpg" alt="Hakkımızda...">
+            </div>
+            <div class="content">
+                <h3>AppleDash'in Hikayesi</h3>
+                <p>Alışverişte güven ve şeffaflığı ön planda tutuyoruz.
+                    Ürün görselleri ile müşteriye ulaşan ürünün uyumunu gösteriyoruz.
+                    Asya modasını daha güvenilir bir deneyim haline getirmek
+                    için çalışıyoruz.
+                    AppleDash, modern yaşamın yanında kaliteli ve özgün tasarımlarıyla
+                    her zaman sizinle.
+                </p>
+                <a href="#" class="btn">Devamını Oku...</a>
+            </div>
+        </div>
+    </section>
+    <!--HAKKIMIZDA SONU-->
+
+    <!--MEMNUNİYET BAŞLANGICI-->
+    <section class="memnuniyet">
+        <h1 class="heading">MÜŞTERİ <span>MEMNUNİYETİ</span></h1>
+        <div class="box-container">
+            <article class="box">
+                <img src="resimler/tirnakİsareti.png" alt="alıntı">
+                <p>Siparişim elime çok kısa sürede ulaştı. 
+                    Ürünün fotoğraftakiyle birebir aynı olması beni ayrıca mutlu etti. 
+                    Kumaş kalitesi gerçekten çok güzel, dikişleri de oldukça özenli. 
+                    Alışveriş sürecim boyunca hiçbir sorun yaşamadım, 
+                    kesinlikle tekrar alışveriş yapacağım.
+                </p>
+                <img src="resimler/jennie.png" alt="kullanıcı" class="user">
+                <h3>Jennie Ruby Jane</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </article>
+            <article class="box">
+                <img src="resimler/tirnakİsareti.png" alt="alıntı">
+                <p>Siparişim elime çok kısa sürede ulaştı. 
+                    Ürünün fotoğraftakiyle birebir aynı olması beni ayrıca mutlu etti. 
+                    Kumaş kalitesi gerçekten çok güzel, dikişleri de oldukça özenli. 
+                    Alışveriş sürecim boyunca hiçbir sorun yaşamadım, 
+                    kesinlikle tekrar alışveriş yapacağım.
+                </p>
+                <img src="resimler/lisa.png" alt="kullanıcı" class="user">
+                <h3>Lalisa Manobal</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </article>
+            <article class="box">
+                <img src="resimler/tirnakİsareti.png" alt="alıntı">
+                <p>Siparişim elime çok kısa sürede ulaştı. 
+                    Ürünün fotoğraftakiyle birebir aynı olması beni ayrıca mutlu etti. 
+                    Kumaş kalitesi gerçekten çok güzel, dikişleri de oldukça özenli. 
+                    Alışveriş sürecim boyunca hiçbir sorun yaşamadım, 
+                    kesinlikle tekrar alışveriş yapacağım.
+                </p>
+                <img src="resimler/jennie.png" alt="kullanıcı" class="user">
+                <h3>Zeynep S. Oktay</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </article>
+        </div>
+    </section>
+    <!--MEMNUNİYET SONU-->
+
+    <!--İLETİŞİM BAŞLANGICI-->
+    <section class="iletisim">
+        <h1 class="heading">İLETİŞİME <span>GEÇİN</span></h1>
+        <div class="row">
+            <iframe 
+            class="map"
+            src="https://maps.google.com/maps?q=Izmir%20Saat%20Kulesi&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <form id="iletisim-form" action="islem.php" method="POST" novalidate>
+            <h3>BİZİMLE İLETİŞİME GEÇİN</h3>
+            <div class="inputBox">
+                <i class="fas fa-user"></i>
+                <input type="text" id="isim" name="isim" placeholder="isim">
+                <small class="hata-mesaji"></small>
+            </div>
+            <div class="inputBox">
+                <i class="fas fa-envelope"></i>
+                <input type="email" id="mail" name="mail" placeholder="e-mail">
+                <small class="hata-mesaji"></small>
+            </div>
+            <div class="inputBox">
+                <i class="fas fa-phone"></i>
+                <input type="tel" id="telefon" name="telefon" placeholder="telefon numarası">
+                <small class="hata-mesaji"></small>
+            </div>
+            <input type="submit" class="btn" value="Şimdi Geç">
+            </form>
+        </div>
+    </section>
+    <!--İLETİŞİM SONU-->
+
+    <!--DETAYLAR BAŞLANGICI-->
+    <section class="detaylar">
+        <h1 class="heading">BİRLİKTE <span>DAHA GÜZEL</span></h1>
+        <div class="box-container">
+            <article class="box">
+                <div class="image">
+                    <img src="resimler/detaylar1.png" alt="detay...">
+                </div>
+                <div class="content">
+                    <a href="#" class="title">Kadın Emeği</a>
+                    <span>Kadınların gücüyle üretiyoruz</span>
+                    <p>Üretim sürecimizde kadın çalışanlarla birlikte çalışıyor, 
+                        kadın emeğini destekliyor ve emeğin değer gördüğü bir 
+                        dünyaya katkı sağlıyoruz.
+                    </p>
+                    <a href="#" class="btn">Daha Fazla...</a>
+                </div>
+            </article>
+            <article class="box">
+                <div class="image">
+                    <img src="resimler/detaylar2.png" alt="detay...">
+                </div>
+                <div class="content">
+                    <a href="#" class="title">Hayvan Dostu</a>
+                    <span>Her can için iyilik</span>
+                    <p>Elde ettiğimiz kârın %15'ini sokak hayvanlarına destek 
+                        olmak için ayırıyor, onların daha iyi bir yaşam sürmesine 
+                        katkıda bulunuyoruz.
+                    </p>
+                    <a href="#" class="btn">Daha Fazla...</a>
+                </div>
+            </article>
+            <article class="box">
+                <div class="image">
+                    <img src="resimler/detaylar3.png" alt="detay...">
+                </div>
+                <div class="content">
+                    <a href="#" class="title">Çevreye Saygı</a>
+                    <span>Geleceği düşünerek üretiyoruz</span>
+                    <p>Ürünlerimizi geliştirirken çevreye duyarlı bir yaklaşım benimsiyor, 
+                        üretim atıklarımızı özenle geri dönüştürerek doğayı korumayı 
+                        önemsiyoruz.
+                    </p>
+                    <a href="#" class="btn">Daha Fazla...</a>
+                </div>
+            </article>
+        </div>
+    </section>
+    <!--DETAYLAR SONU-->
+
+    <!--FOOTER BAŞLANGICI-->
+    <footer>
+        <div class="share">
+            <a href="#" class="fab fa-facebook"></a>
+            <a href="#" class="fab fa-twitter"></a>
+            <a href="#" class="fab fa-instagram"></a>
+            <a href="#" class="fab fa-linkedin"></a>
+            <a href="#" class="fab fa-pinterest"></a>
+        </div>
+        <div class="links">
+            <a href="#" class="active">Ana Sayfa</a>
+            <a href="#">Yeni Sezon</a>
+            <a href="#">Öne Çıkanlar</a>
+            <a href="#">Hakkımızda</a>
+            <a href="#">Memnuniyet</a>
+            <a href="#">İletişim</a>
+            <a href="#">Detaylar</a>
+        </div>
+        <div class="credit">
+            <span>AppleDash</span> - Tüm Hakları Saklıdır
+        </div>
+    </footer>
+    <!--FOOTER SONU-->
+
+    <script src="script.js"></script>
+</body>
+</html>
